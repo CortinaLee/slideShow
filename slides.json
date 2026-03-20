@@ -1,0 +1,37 @@
+[
+  {
+    "src": "images/maldives.jpg",
+    "url": "https://en.wikipedia.org/wiki/Maldives",
+    "caption": "Maldives - Tropical paradise with crystal-clear waters"
+  },
+  {
+    "src": "images/paris.jpg",
+    "url": "https://en.wikipedia.org/wiki/Paris",
+    "caption": "Paris - The city of lights and romance"
+  },
+  {
+    "src": "images/bali.jpg",
+    "url": "https://en.wikipedia.org/wiki/Bali",
+    "caption": "Bali - Island of gods and beautiful beaches"
+  },
+  {
+    "src": "images/newyork.jpg",
+    "url": "https://en.wikipedia.org/wiki/New_York_City",
+    "caption": "New York City - The city that never sleeps"
+  },
+  {
+    "src": "images/tokyo.jpg",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "caption": "Tokyo - A vibrant blend of tradition and modernity"
+  },
+  {
+    "src": "images/santorini.jpg",
+    "url": "https://en.wikipedia.org/wiki/Santorini",
+    "caption": "Santorini - Stunning sunsets and whitewashed buildings"
+  },
+  {
+    "src": "images/kyoto.jpg",
+    "url": "https://en.wikipedia.org/wiki/Kyoto",
+    "caption": "Kyoto - Historic temples and beautiful gardens"
+  }
+]

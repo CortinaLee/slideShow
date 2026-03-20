@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Travel Destinations</title>
+        <link rel="stylesheet" href="slideShow.css" />
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+        <script type="text/javascript" src="slideShow.js" defer></script>
+        <!--
+        Instructions to run a local Python HTTP server to serve JSON files:
+        1. Place your JSON file in a folder.
+        2. Open terminal/command prompt.
+        3. Navigate to the folder with 'cd path/to/your/folder'.
+        4. Run 'python -m http.server 8000' to start the server.
+        5. Open browser and go to 'http://localhost:8000/yourfile.json'.
+        6. To stop the server, press Ctrl + C in the terminal.
+        -->
+    </head>
+    <body>
+        <main class="calculator-card">
+            <h1>Travel Destinations</h1>
+
+            <figure id="slideshow-container">
+                <a id="slide_link" href="#">
+                    <img id="slide_image" alt="World Travel" />
+                </a>
+                <figcaption id="slide_text"></figcaption>
+            </figure>
+
+            <div id="footnote">
+                Click the photo for more details...
+                <button id="btnToggle" class="control-btn">Pause</button>
+            </div>
+        </main>
+    </body>
+</html>
